@@ -1,0 +1,30 @@
+{
+  "response": [
+    {
+      "maintainer": "Masud Parvez",
+      "oem": "Xiaomi",
+      "device": "Redmi Note 12 5G / POCO X5 5G",
+      "filename": "GazaOSAndroid-16.2-20261127-stone-v16.2-OFFICIAL-VANILLA.zip",
+      "download": "https://github.com/Gtajisan/stone/releases/download/v16.2-20261127/GazaOSAndroid-16.2-20261127-stone-v16.2-OFFICIAL-VANILLA.zip",
+      "timestamp": 1795781529,
+      "md5": "891a5a48b60b0b25ac370c04d3264e25",
+      "sha256": "4b87c908f6444cc9831739647966b2c52a3cac219f037d23895a7ffbc681922b",
+      "size": 1401335266,
+      "version": "16.2",
+      "os_patch_level": "2026-11-01",
+      "os_sdk_level": 36,
+      "buildtype": "OFFICIAL",
+      "forum": "",
+      "gapps": "",
+      "firmware": "",
+      "modem": "",
+      "bootloader": "",
+      "recovery": "",
+      "paypal": "",
+      "telegram": "https://gazaos.github.io",
+      "dt": "https://github.com/Gtajisan/device_xiaomi_stone/tree/16.2",
+      "common-dt": "",
+      "kernel": "https://github.com/Gtajisan/kernel_xiaomi_stone/tree/16.2"
+    }
+  ]
+}
