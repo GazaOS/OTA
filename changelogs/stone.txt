@@ -1,89 +1,13 @@
-==========================================
-GazaOS v16.2 Official - Redmi Note 12 5G / POCO X5 5G (stone)
-==========================================
-Build Date: 2026-11-27
-Maintainer: Masud Parvez
-Build Type: OFFICIAL (VANILLA)
-Android Version: 16 (SDK 36 / Security Patch 2026-11-01)
-Package: GazaOSAndroid-16.2-20261127-stone-v16.2-OFFICIAL-VANILLA.zip
-SHA256: 4b87c908f6444cc9831739647966b2c52a3cac219f037d23895a7ffbc681922b
-MD5: 891a5a48b60b0b25ac370c04d3264e25
+Changelog
+=========
 
-Highlights:
-- Full HyperOS-Hybrid Control Center QS defaults (split shade, horizontal swipe, rounded-square sliders & tiles, blurred vertical volume dialog)
-- One-tap UI Preset switcher in Gaza Lab (HyperOS Control Center <-> AOSP Look Lite)
-- Lightweight HyperOS 4 wallpapers, audio suite, bootanimation, and MiSans Latin font
-- Rebranded Settings, Updater, SetupWizard, Launcher3, LineageParts, LockStyles, and LunarisMonet with GazaOS emerald (#007A3D) identity
-- SurfaceFlinger boost, Reality Engine, 60/90/120 Hz frame rate categories, low-end kawase_darkmoon blur, and FaceUnlock enabled for stone
-
-Source & Device Changes:
-
-* Vendor & Build System (vendor/lineage):
-- [vendor: Preserve spaces in GAZAOS_MAINTAINER property] (12044485)
-- [vendor: Support official build type and OTA JSON fallbacks] (e1974a29)
-- [vendor: Add Soong patch to respect TMPDIR for Java tools] (69e2d7f4)
-
-* Frameworks & HyperOS Control Center (frameworks/base):
-- [SystemUI: Enable HyperOS Control Center defaults, rounded-square sliders, and GazaOS volume style] (d4ef82f1a66c)
-- [SystemUI: Default HyperOS art2 clock with HyperBlur/parallax and add HyperOS clock fonts] (dbbd17827555)
-- [SystemUI: Align lockscreen card radius to HyperOS-Hybrid 24dp squircle] (259cf2a5d92a)
-
-* Gaza Lab (Singularity) (packages/apps/Singularity):
-- [Singularity: Align HyperOS Control Center defaults and add HyperOS/AOSP Lite UI preset] (ac0b9fe0)
-- [Singularity: Enable HyperBlur clock blend by default and link HyperOS Lock Styles Studio] (1b922b76)
-- [Singularity: Brand zh-rCN dashboard title as Gaza Lab] (d22fc6e3)
-
-* Settings (packages/apps/Settings):
-- [Settings: Use device badge icon for About phone tile on homepage] (483ef14681f)
-- [Settings: Add GazaOS Hybrid preset and dynamic About Phone controller] (1c3c567f22d)
-- [Settings: Remove hardcoded stone maintainer entry from Dev Info menu] (99fc5e929cc)
-
-* Launcher3 (packages/apps/Launcher3):
-- [Launcher3: Fix preset preference click handler on ComposePreferenceFragment] (fa68fbc72b)
-- [Launcher3: Add HyperOS Recents, squircle expanded folders, Hybrid defaults, and presets] (01d5856e17)
-- [Launcher3: Fix Smartspace page indicator flicker] (6720d6b8f0)
-
-* Updater (packages/apps/Updater):
-- [Updater: Rebrand to GazaOS, adopt HyperOS 24dp card shapes, and update OTA endpoints] (cb9ec21)
-- [Updater: Revamp UI with Material 3 Expressive and animations] (88a4972)
-- [Updater: Add vanilla ota support [2/2]] (01ecb91)
-
-* SetupWizard (packages/apps/SetupWizard):
-- [SetupWizard: Port GazaOS crest logo, emerald accent, and GazaOS strings] (0a27f4c)
-- [SetupWizard: Also enable DeviceSpecificActivity in test scripts] (27ad566)
-- [SetupWizard: Drop LineageOS copyright years] (e51ed34)
-
-* LineageParts (packages/apps/LineageParts):
-- [LineageParts: Rebrand strings, crest artwork, and props to GazaOS] (358a94c)
-- [LineageParts: Update LiveDisplay color profiles to match AOSP] (847ef24)
-- [LineageParts: Add partial screenshot action] (10705e1)
-
-* LockStyles (packages/apps/LockStyles):
-- [LockStyles: Rebrand to GazaOS Lock Styles, add HyperOS Studio presets, and enable HyperBlur/parallax] (745aa93)
-- [Introduce oneui like clock stretch support [2/3]] (5696b35)
-- [Introduce spatial depth clock support [2/2]] (8805cc8)
-
-* Monet & Theming (packages/apps/LunarisMonet):
-- [LunarisMonet: Rebrand to GazaOS Monet and update HyperOS-Hybrid palette] (9639a90)
-- [Add advanced Material 3 Expressive color picker] (bb49f9c)
-- [Switch to compact navbar design] (4296433)
-
-* Soong Build System (build/soong):
-- [gen_build_prop: Decode __GAZAOS_SPACE__ in property variables] (857e3f797)
-- [soong: Add GazaOS ASCII banner, versioning vars, and Java TMPDIR support] (e59df3724)
-- [Allow prebuilt_first_stage_ramdisk to be used] (de2496e30)
-
-* Build Make (build/make):
-- [releasetools: Rebrand OTA banner to GazaOS and prefer ro.gazaos.build.version] (e96160bc51)
-- [build: Handle `BOARD_USES_RECOVERY_AS_BOOT` case for `BOARD_CUSTOM_BOOTIMG_MK`] (bac50cb965)
-- [fixup! core & tools: system_dlkm: add dynamic partition] (f54047a91c)
-
-* System Core (system/core):
-- [debuggerd: Report GazaOS build version in tombstones] (8b00cd0a1)
-- [init: Update safety net props] (8be5ca65e)
-- [init: Allow surfaceflinger to use the big cluster] (a4904313e)
-
-* Device Tree (stone) (device/xiaomi/stone):
-- [stone: Default to Official Vanilla build (WITH_GMS ?= false)] (94daaa2)
-- [stone: Enable Official GazaOS & Lunaris display, GMS, and feature flags] (70e39c4)
-- [stone: Adapt OTA, Settings device info, and dependencies for GazaOS] (bd34b95)
+**27/11/26**
+- Initial Official Vanilla release of GazaOS v16.2 (Android 16 / November 2026 security patch 2026-11-01)
+- Set maintainer metadata to Masud Parvez cleanly across system properties and OTA JSON
+- Enable full HyperOS Control Center QS defaults (split shade, horizontal swipe, rounded-square sliders & tiles, blurred vertical GazaOS volume panel)
+- Add one-tap "AOSP Look Lite" preset switcher alongside HyperOS Control Center inside Gaza Lab (Singularity)
+- Enable HyperOS art2 clock with HyperBlur & parallax and 24dp squircle lockscreen cards
+- Bundle lightweight HyperOS 4 wallpapers, audio suite, MiSans Latin font, Datura firewall, ViPER4AndroidFX & Dolby Atmos
+- Configure stone (Redmi Note 12 5G / POCO X5 5G) with SurfaceFlinger boost, Reality Engine, 60/90/120 Hz adaptive frame categories, kawase_darkmoon blur, and FaceUnlock
+- Point Stone Updater overlay to GazaOS/OTA 16.2 endpoints and add About Phone hardware specs overlay
+- Fix multi-word GAZAOS_MAINTAINER space handling in build/soong & vendor/lineage and preserve official OTA JSON fallbacks
